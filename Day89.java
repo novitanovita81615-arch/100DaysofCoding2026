@@ -1,14 +1,17 @@
+import java.util.Scanner;
+
 public class day89 {
 
-    static int tambah() {
-        int a = 10;
-        int b = 5;
+    static int tambah(int a, int b) {
         return a + b;
     }
 
     public static void main(String[] args) {
-        int hasil = tambah();
+        Scanner sc = new Scanner(System.in);
 
-        System.out.println("Hasil : " + hasil);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+
+        System.out.println("Hasil: " + tambah(a, b));
     }
 }
